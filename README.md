@@ -34,7 +34,8 @@ A 6-month rolling average provides a balanced view of sales performance.
 ---
 
 ## Project Structure
-```sales-trend-smoothing/
+```
+sales-trend-smoothing/
 ├── data/
 │ └── retail_sales.csv
 ├── notebooks/
@@ -70,7 +71,7 @@ A 6-month rolling average provides a balanced view of sales performance.
 If jupyter notebook doesn't work, using python -m notebook ensures the correct Python environment is used.
 
 5. In the browser, open:
-    code
+    ```code
 
     notebooks/rolling_sales_trends.ipynb
 
